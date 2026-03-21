@@ -1,0 +1,23 @@
+.filters {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.filters select,
+.filters input[type='date'] {
+  padding: 8px 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #f5f5f5;
+  color: #333;
+  outline: none;
+  cursor: pointer;
+}
+
+.filters select:focus,
+.filters input[type='date']:focus {
+  border-color: #4f46e5;
+}

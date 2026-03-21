@@ -1,0 +1,86 @@
+.budget-page {
+  padding: 24px 32px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.budget-page h1 {
+  font-size: 24px;
+  color: #1a1a1a;
+  margin: 0 0 24px;
+}
+
+.budget-form {
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  margin-bottom: 24px;
+}
+
+.budget-form label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.budget-input-row {
+  display: flex;
+  gap: 12px;
+}
+
+.budget-input-row input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.budget-input-row input:focus {
+  border-color: #4f46e5;
+}
+
+.budget-input-row button {
+  background: #4f46e5;
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.budget-input-row button:hover {
+  background: #4338ca;
+}
+
+.budget-warning {
+  margin-top: 16px;
+  padding: 14px 20px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 48px;
+  color: #888;
+  font-size: 15px;
+  background: #fff;
+  border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+  .budget-page { padding: 16px; }
+  .budget-input-row { flex-direction: column; }
+}
